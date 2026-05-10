@@ -1,0 +1,9 @@
+Shot count: 10
+Checkpoint: E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_perceptual_from5r_10shot.pth
+Test pairs: 90
+Average PSNR: 27.6724
+Average SSIM: 0.7969
+Average LPIPS: 0.2660
+Saved outputs: 5
+Outputs directory: E:\converence\converence\few_shot_realesrgan\evaluation\10_shot_perceptual_from5r_outputs
+Metrics CSV: E:\converence\converence\few_shot_realesrgan\evaluation\10_shot_perceptual_from5r_test_metrics.csv

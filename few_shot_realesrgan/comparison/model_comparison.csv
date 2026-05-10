@@ -1,0 +1,5 @@
+model,checkpoint_path,test_pairs,psnr,ssim,lpips
+pretrained,E:\converence\converence\few_shot_realesrgan\weights\RealESRGAN_x4plus.pth,90,24.8854,0.7253,0.2273
+5_shot,E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_5shot.pth,90,27.5617,0.7923,0.3161
+10_shot,E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_10shot.pth,90,27.7279,0.7989,0.3037
+20_shot,E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_20shot.pth,90,27.7836,0.8013,0.3068

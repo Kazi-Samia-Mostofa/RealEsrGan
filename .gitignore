@@ -1,0 +1,18 @@
+.jupyter_runtime/
+.ipynb_checkpoints/
+.venv*/
+pip-temp/
+python-*.exe
+
+__pycache__/
+*.py[cod]
+
+# Large regenerated datasets and archives.
+few_shot_realesrgan/data/downloads/
+few_shot_realesrgan/data/raw_hr/
+few_shot_realesrgan/data/hr/
+few_shot_realesrgan/data/lr_x4/
+few_shot_realesrgan/data/few_shot/
+
+# Local notebook/runtime noise.
+*.log

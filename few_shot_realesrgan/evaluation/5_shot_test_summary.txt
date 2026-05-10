@@ -1,0 +1,9 @@
+Shot count: 5
+Checkpoint: E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_5shot.pth
+Test pairs: 90
+Average PSNR: 27.5617
+Average SSIM: 0.7923
+Average LPIPS: 0.3161
+Saved outputs: 10
+Outputs directory: E:\converence\converence\few_shot_realesrgan\evaluation\5_shot_outputs
+Metrics CSV: E:\converence\converence\few_shot_realesrgan\evaluation\5_shot_test_metrics.csv

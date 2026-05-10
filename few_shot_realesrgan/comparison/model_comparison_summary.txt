@@ -1,0 +1,7 @@
+Model comparison on the held-out test set
+Test pairs: 90
+
+pretrained: PSNR=24.8854, SSIM=0.7253, LPIPS=0.2273, checkpoint=E:\converence\converence\few_shot_realesrgan\weights\RealESRGAN_x4plus.pth
+5_shot: PSNR=27.5617, SSIM=0.7923, LPIPS=0.3161, checkpoint=E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_5shot.pth
+10_shot: PSNR=27.7279, SSIM=0.7989, LPIPS=0.3037, checkpoint=E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_10shot.pth
+20_shot: PSNR=27.7836, SSIM=0.8013, LPIPS=0.3068, checkpoint=E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_20shot.pth

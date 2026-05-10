@@ -1,0 +1,7 @@
+shot_count=10
+epochs_completed=20
+num_epochs_requested=20
+FULL_EPOCHS_COMPLETED=True
+best_epoch=18
+best_val_psnr=27.914791
+checkpoint_path=E:\converence\converence\few_shot_realesrgan\checkpoints\realesrgan_x4_retrained_history_10shot.pth
